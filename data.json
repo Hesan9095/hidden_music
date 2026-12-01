@@ -1,0 +1,2941 @@
+{
+  "tracks": [
+    {
+      "id": "archive-1",
+      "title": "Keshidi Par",
+      "cover": "images/covor/Keshidipar.jpg",
+      "duration": "2:04",
+      "file": "https://dl.musicchi.net/1402/10/21/Mehrad%20Hidden%20-%20Keshidi%20Par.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-2",
+      "title": "Ghol Yakh",
+      "cover": "images/covor/gholyakh.jpg",
+      "duration": "1:13",
+      "file": "https://dl.yekmusic.com/Song/Mehrad%20Hidden%20%7C%20Shab%20Too%20Moohaye%20(320).mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-3",
+      "title": "Oostaye Ghadimi",
+      "cover": "images/covor/oostaye.jpg",
+      "duration": "4:03",
+      "file": "https://ts14.tarafdari.com/contents/user832235/content-sound/oostaye_ghadimi.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-4",
+      "title": "Time After Time",
+      "cover": "images/fav/favmain.png",
+      "duration": "5:52",
+      "file": "https://s2.uupload.ir/filelink/A1dnzSQSAIRQ_0493bf05a0/hidden_-_time_after_time_inog.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-5",
+      "title": "Noghte Joosh",
+      "cover": "images/covor/Noghte-joosh.jpg",
+      "duration": "3:50",
+      "file": "https://ts8.tarafdari.com/contents/user664487/content-sound/ravani_cd_1_track_9_320.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-6",
+      "title": "Let Me",
+      "cover": "images/covor/letme.jpg",
+      "duration": "3:47",
+      "file": "https://ts10.tarafdari.com/contents/user767993/content-sound/let_me1.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-7",
+      "title": "Miam Ro Khatet",
+      "cover": "images/covor/miamrokhatet.jpg",
+      "duration": "4:41",
+      "file": "https://ts11.tarafdari.com/contents/user758627/content-sound/sohrab_mj_miam_rooye_khatet_ft_mehrad_hidden_catchybeatz_ali.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Sohrab MJ",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-8",
+      "title": "Be Omid To",
+      "cover": "images/covor/beomidto.jpg",
+      "duration": "4:55",
+      "file": "https://ts10.tarafdari.com/contents/user767993/content-sound/be_omide_to.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-9",
+      "title": "Khoda Kooshi",
+      "cover": "images/covor/khodakoosi.jpg",
+      "duration": "3:26",
+      "file": "https://dl.musicchi.net/1401/09/19/Arta%20-%20Khoda%20Kooshi%20%28Ft.%20Mehrad%20Hidden%29.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Arta",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-10",
+      "title": "Tehran Mibinamet",
+      "cover": "images/covor/tehranmibinamet.jpg",
+      "duration": "4:47",
+      "file": "https://ts12.tarafdari.com/contents/user764868/content-sound/zedbazi_-_tehran_mibinamet.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-11",
+      "title": "Az Tehran Motenaferan",
+      "cover": "images/covor/aztehran.jpg",
+      "duration": "4:13",
+      "file": "http://dlrapfarsi.ir/Mp3/1400/Sohrab%20MJ%20&%20Mehrad%20Hidden%20&%20Saman%20Wilson%20&%20Ali%20K/Sohrab%20MJ%20&%20Mehrad%20Hidden%20&%20Saman%20Wilson%20&%20Ali%20K%20%E2%80%93%20Az%20Tehran%20Motenaferan.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Sohrab MJ",
+        "Mehrad Hidden",
+        "Saman Wilson",
+        "Ali K"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-12",
+      "title": "Menhaye Yek",
+      "cover": "images/covor/menhaye.jpg",
+      "duration": "4:47",
+      "file": "https://dlm.arshfollower.com/musician/1403/10/Sohrab-MJ-Menhaye-Yek-(Ft-Mehrad-Hidden)-arsh-music.ir-320.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Sohrab MJ",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-13",
+      "title": "Khafe Sho",
+      "cover": "images/covor/khafesho.jpg",
+      "duration": "6:25",
+      "file": "https://ts10.tarafdari.com/contents/user767993/content-sound/mehrad_hidden_-_khafe_sho.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-14",
+      "title": "Az Khazar Ta Khalije Fars",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "3:35",
+      "file": "https://xx.sahand-music.ir/Archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Az%20Khazar%20Ta%20Khalije%20Fars.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-15",
+      "title": "Tabestoon",
+      "cover": "images/fav/favmain.png",
+      "duration": "5:58",
+      "file": "https://dl.sultanmusic.ir/music/1403/4/3/Zedbazi%20-%20Tabstoon%20Kotahe.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-16",
+      "title": "Ahangamoon Khodast",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "6:28",
+      "file": "https://xx.music-doni.ir/archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Ahangamon%20Khodast.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-17",
+      "title": "Sa'at Vayse",
+      "cover": "images/covor/saat.jpg",
+      "duration": "5:12",
+      "file": "https://dl.my-ahangha.ir/up/2015/9/Zedbazi,%20Behzad%20Leito%20-%20Saat%20Vayse%20320_(Ahangha.Net).mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Zedbazi",
+        "Behzad Leito"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-18",
+      "title": "Daro Baz Kon",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "5:58",
+      "file": "https://dl.musicchi.net/1401/03/19/Zedbazi-Daro-Baz-Kon.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-19",
+      "title": "Bache Mahal",
+      "cover": "images/covor/bache.jpg",
+      "duration": "6:38",
+      "file": "https://ts5.tarafdari.com/contents/user703410/content-sound/zedbazi_-_bache_mahal.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-20",
+      "title": "Zamin Safe",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "6:30",
+      "file": "https://ts1.tarafdari.com/contents/user138722/content-sound/zedbazi-zamin-saafe.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-21",
+      "title": "Obi",
+      "cover": "images/covor/obi.jpg",
+      "duration": "5:59",
+      "file": "https://dl.bandmusic.ir/files/1403/06/17/Zedbazi%20-%20Obi.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-22",
+      "title": "Taze Shurue Zendegimoone",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "5:58",
+      "file": "https://xx.music-doni.ir/archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Taze%20Shurue%20Zendegimoone.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-23",
+      "title": "Talafate Jang",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "3:02",
+      "file": "https://myniloomusic.musicmelllnet.com/Niloo/Zedbazi/Zedbazi%20-%20Talafate%20Jang.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-24",
+      "title": "Party",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "4:17",
+      "file": "https://xx.sahand-music.ir/Archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Party.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-25",
+      "title": "Bekhand Masnoei",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "5:02",
+      "file": "https://download1.musitraf.com/Music/2023/Unknown%20Artist/Unknown%20Artist%20-%20Bekhand%20Masnoei.mp3?src=download1",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-26",
+      "title": "Mesle Man",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "6:09",
+      "file": "https://xx.sahand-music.ir/Archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Mesle%20Man.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-27",
+      "title": "Kooche",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "4:41",
+      "file": "https://xx.sahand-music.ir/Archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Kooche.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-28",
+      "title": "Dastane Ma",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "6:11",
+      "file": "https://xx.music-doni.ir/archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Dastane%20Ma.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-29",
+      "title": "Chon Ke Divoonatam",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "3:08",
+      "file": "https://xx.sahand-music.ir/Archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Chon%20Ke%20Divoonatam.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-30",
+      "title": "Bi Hess",
+      "cover": "images/covor/Zed.jpg",
+      "duration": "5:44",
+      "file": "https://dl.bandmusic.ir/files/1403/06/12/ZedBazi%20-%20Bi%20Hess.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-31",
+      "title": "Pedare Man Bad Mano",
+      "cover": "images/covor/pedareman.jpg",
+      "duration": "6:41",
+      "file": "https://dl.musicchi.net/1402/03/16/Zed%20Bazi%20-%20Pedare%20Man%20Bad%20Mano%20Negah%20Mikone.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-32",
+      "title": "Montazer Boodan Kariye Ke",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "5:07",
+      "file": "https://ts5.tarafdari.com/contents/user572353/content-sound/zedbazi-montazer-boodan-kaarie-ke-bazi-vaghta-pesara-bara-do_2.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-33",
+      "title": "Delam Tang Shodeh",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "4:11",
+      "file": "https://sv2.bibakmusic.com/Music/98/khordad/1/ZedBazi%20Delam%20Tang%20Shodeh%20320%20.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-34",
+      "title": "Mersi Koli",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "4:27",
+      "file": "https://sv2.bibakmusic.com/Music/98/khordad/1/ZedBazi%20Mersi%20Koli%20320%20.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-35",
+      "title": "Nabayad Vaysam",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "5:27",
+      "file": "https://sv2.bibakmusic.com/Music/98/khordad/1/ZedBazi%20Nabayad%20Vaysim%20320%20.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-36",
+      "title": "Tehran Male Mane",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "6:35",
+      "file": "https://ts2.tarafdari.com/contents/user554482/content-sound/1_zedbazi_-_tehran_maale_mane.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-37",
+      "title": "Nakoni Bavar",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "5:19",
+      "file": "https://ts12.tarafdari.com/contents/user800312/content-sound/zedbazi-nakoni-bavar-ft-behzad-leito-128.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Zedbazi",
+        "Behzad Leito"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-38",
+      "title": "Chera Badi",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "4:05",
+      "file": "https://ts12.tarafdari.com/contents/user808697/content-sound/hichkas_-_chera_badi.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-39",
+      "title": "Tabstoon Kotahe",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": "5:58",
+      "file": "https://dl.sultanmusic.ir/music/1403/4/3/Zedbazi%20-%20Tabstoon%20Kotahe.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-40",
+      "title": "Cigare Soorati",
+      "cover": "images/covor/sigar.jpg",
+      "duration": "6:00",
+      "file": "https://ts17.tarafdari.com/contents/user9694/content-sound/cigare_soorati_320.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-41",
+      "title": "Pas Chi Shod",
+      "cover": "images/covor/paschishod.jpg",
+      "duration": "4:35",
+      "file": "https://ts14.tarafdari.com/contents/user800312/content-sound/mehrad-hidden-pas-chi-shod-ft-tara-128.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-42",
+      "title": "Reason (HHU)",
+      "cover": "images/covor/reason.jpg",
+      "duration": "3:36",
+      "file": "http://dl.tehsong.xyz/tehsong/Hosein/99/Bahman/Persian-Music/08/HHU%20-%20Reason.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-43",
+      "title": "Space (HHU)",
+      "cover": "images/covor/space.jpg",
+      "duration": "3:34",
+      "file": "http://dl.tehsong.xyz/tehsong/Hosein/99/Dey/Persian-Music/05/HHU%20-%20Space.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-44",
+      "title": "Gloomy (HHU)",
+      "cover": "images/covor/gloomy.jpg",
+      "duration": "4:08",
+      "file": "https://dl.tehsong.xyz/tehsong/Hosein/1400/Aban/Persian-Music/29/HHU%20-%20Gloomy%20(128).mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-45",
+      "title": "Dard",
+      "cover": "images/covor/dard.jpg",
+      "duration": "5:48",
+      "file": "http://dl2.sarimusic.in/Old/1396/09/25/Me/Mehrad%20Hidden%20-%20Singles/Mehrad%20Hidden%20-%20Dard.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-46",
+      "title": "Keybaz",
+      "cover": "images/covor/Keybaz-main.jpg",
+      "duration": "3:43",
+      "file": "https://dl.my-ahangha.ir/up/2019/Mehrad%20Hidden%20-%20Keybaz.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-47",
+      "title": "Ghogha",
+      "cover": "images/covor/ghogha.jpg",
+      "duration": "2:50",
+      "file": "https://ts1.tarafdari.com/contents/user238206/content-sound/01.zakhmi_-_ghogha_ft_mehrad_hidden.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Zakhmi",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-48",
+      "title": "Ma",
+      "cover": "images/covor/ma.jpg",
+      "duration": "5:33",
+      "file": "https://dl.bandmusic.ir/files/1404/01/21/Sohram%20Mj%20&%20Mehrad%20Hidden%20-%20Ma.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Sohrab MJ",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-49",
+      "title": "Lili Lili Hozak",
+      "cover": "images/covor/lilihozak.jpg",
+      "duration": "4:14",
+      "file": "https://ts17.tarafdari.com/contents/user881114/content-sound/mehrad_hidden_ft_sohrab_mj_-_lili_hozak_320_r3d.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Sohrab MJ"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-50",
+      "title": "Lumpen",
+      "cover": "images/covor/lumpen.jpg",
+      "duration": "5:54",
+      "file": "https://ts10.tarafdari.com/contents/user760078/content-sound/02_mehrad_hidden_ft_zakhmi_-_lumpen.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Zakhmi"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-51",
+      "title": "Ashpaz",
+      "cover": "images/covor/Ashpaz.jpg",
+      "duration": "5:24",
+      "file": "https://mokhtalefmusic.musitraf.com/music/1398/06/20/Mehrad%20Hidden%20%2C%20Canis%20%26%20Saman%20Wilson%20-%20Ashpaz.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Canis",
+        "Saman Wilson"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-52",
+      "title": "Mosser",
+      "cover": "images/covor/Mosser.jpg",
+      "duration": "5:33",
+      "file": "https://ts5.tarafdari.com/contents/user244319/content-sound/shayea_-_mosser_ft._mehrad_hidden.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Shayea",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-53",
+      "title": "Rock A Chock",
+      "cover": "images/covor/Rock.jpg",
+      "duration": "5:57",
+      "file": "https://ts14.tarafdari.com/contents/user800312/content-sound/02_-_mehrad_hidden_ft_pishro_-_rock_a_chock2.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Pishro"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-54",
+      "title": "Oomadam To Shahr",
+      "cover": "images/covor/oomadam.jpg",
+      "duration": "4:36",
+      "file": "https://cdn.musicgitar.ir/Music/Sijal/320/Sijal%20-%20Oomadam%20Too%20Shahr%20[320].mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-55",
+      "title": "Aroos",
+      "cover": "images/covor/aroos.jpg",
+      "duration": "5:08",
+      "file": "https://dl.my-ahangha.ir/up/2021/Mehrad%20Hidden%20-%20Aroos.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-56",
+      "title": "Gang Gang Gang",
+      "cover": "images/covor/gang.jpg",
+      "duration": "3:20",
+      "file": "https://dl.musicchi.net/1401/06/14/Mehraad%20Hidden%20Ft%20Canis%20-%20Gang%20Gang%20Gang.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Canis"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-57",
+      "title": "Dardesar",
+      "cover": "images/covor/Dardesar.jpg",
+      "duration": "2:44",
+      "file": "https://mokhtalefmusic.musitraf.com/music/1399/07/10/Behzad%20Leito%20-%20Dardesar%20%28Ft%20Catchybeatz%29%20%5B320%5D.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-58",
+      "title": "Kamin",
+      "cover": "images/covor/Kamin.jpg",
+      "duration": "4:12",
+      "file": "https://mokhtalefmusic.musitraf.com/music/1398/07/26/Mehrad%20Hidden%20Ft%20Zakhmi%20-%20Kamin.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Zakhmi"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-59",
+      "title": "Moorche",
+      "cover": "images/covor/Moorche.jpg",
+      "duration": "3:17",
+      "file": "https://ts10.tarafdari.com/contents/user775338/content-sound/sepehr_khalse_mehrad_hidden_moorche.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Sepehr Khalse",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-60",
+      "title": "Seyl",
+      "cover": "images/covor/Seyl.jpg",
+      "duration": "5:52",
+      "file": "https://dlpardis.musitraf.com/Music/1398/10/12/Mehrad%20Hidden%20FT.%20Shayea%20-%20Seyl.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Shayea"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-61",
+      "title": "Journalist",
+      "cover": "images/covor/Journalist.jpg",
+      "duration": "4:35",
+      "file": "https://ts11.tarafdari.com/contents/user599939/content-sound/saman_wilson_mehrad_hidden_sepehr_khalse_saady_journalist.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Saman Wilson",
+        "Mehrad Hidden",
+        "Sepehr Khalse",
+        "Saady"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-62",
+      "title": "Fresh",
+      "cover": "images/covor/Fresh.jpg",
+      "duration": "4:35",
+      "file": "https://mokhtalefmusic.musitraf.com/music/1400/09/16/Sijal%20%26%20Mehrad%20Hidden%20%26%20Behzad%20Leito%20%26%20Sepehr%20Khalse%20-%20Fresh%20%28320%29.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Sijal",
+        "Mehrad Hidden",
+        "Behzad Leito",
+        "Sepehr Khalse"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-63",
+      "title": "Nakhla",
+      "cover": "images/covor/Nakhla.jpg",
+      "duration": "4:42",
+      "file": "https://ts13.tarafdari.com/contents/user800312/content-sound/fullarchive_hiphop1.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Sepehr Khalse",
+        "Sijal"
+      ],
+      "releaseDate": "2023-02-10",
+      "coverNote": null
+    },
+    {
+      "id": "archive-64",
+      "title": "Moji",
+      "cover": "images/covor/Moji.jpg",
+      "duration": "4:17",
+      "file": "https://ts14.tarafdari.com/contents/user823655/content-sound/moji_shayeaft._mehrad_hidden.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Shayea",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-65",
+      "title": "Khodafez",
+      "cover": "images/covor/Khodafez.jpg",
+      "duration": "3:47",
+      "file": "https://cdns.musicsmelon.com/Music/Mehrad%20Hidden%20-%20Khodafez%20(320).mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2023-10-11",
+      "coverNote": null
+    },
+    {
+      "id": "archive-66",
+      "title": "Mama",
+      "cover": "images/covor/Mama.jpg",
+      "duration": "3:41",
+      "file": "https://dl.pmcmusic.tv/1403/02/Sijal%20%26%20Mehrad%20Hidden%20-%20Mama.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Sijal",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-67",
+      "title": "Bowrelas",
+      "cover": "images/covor/Bowrelas.jpg",
+      "duration": "5:54",
+      "file": "https://dl.ememay.ir/Music/Catchybeatz/songs/Bowrelas-Catchybeatz-Mehrad-Hidden-320.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Catchybeatz",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-68",
+      "title": "Beham Rikhte",
+      "cover": "images/covor/Beham-Rikhte.jpg",
+      "duration": "4:44",
+      "file": "https://ts17.tarafdari.com/contents/user741593/content-sound/alireza_jj_mehrad_hidden_-_beham_rikhte.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Alireza JJ",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-69",
+      "title": "Boro Khoone",
+      "cover": "images/covor/Boro-Khoone.jpg",
+      "duration": "6:32",
+      "file": "https://musictaj.musitraf.com/song403/bhr/Mahyar%20x%20Shayea%20x%20Mehrad%20Hidden%20-%20Boro%20Khoone.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mahyar",
+        "Mehrad Hidden",
+        "Shayea"
+      ],
+      "releaseDate": "2024-08-03",
+      "coverNote": null
+    },
+    {
+      "id": "archive-70",
+      "title": "Dele Man",
+      "cover": "images/covor/Dele-Man.jpg",
+      "duration": "3:03",
+      "file": "https://musictaj.musitraf.com/song403/bhr/Mehrad%20Hidden%20x%20Canis%20-%20Dele%20Man.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Canis"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "archive-71",
+      "title": "Karma",
+      "cover": "images/covor/Karma.jpg",
+      "duration": "3:01",
+      "file": "https://musictaj.musitraf.com/song403/zmstn/Mehrad%20Hidden%20x%20Sohrab%20Mj%20-%20Karma.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Sohrab MJ"
+      ],
+      "releaseDate": "2024-12-18",
+      "coverNote": null
+    },
+    {
+      "id": "archive-72",
+      "title": "Mano Bespar",
+      "cover": "images/covor/Mano-Bespar.jpg",
+      "duration": "4:30",
+      "file": "https://visit1.navahang.net/media/2025/mp3/02/hq/Mehrad%20Hidden%20&%20Kaviano%20-%20Mano%20Bespar.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Kaviano",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2025-02-19",
+      "coverNote": null
+    },
+    {
+      "id": "archive-73",
+      "title": "Refighe Man",
+      "cover": "images/covor/Refighe-Man.jpg",
+      "duration": "3:31",
+      "file": "https://visit1.navahang.net/media/2025/mp3/05/hq/Mehrad%20Hidden%20&%20Kaviano%20-%20Refighe%20Man.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Kaviano",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2025-05-09",
+      "coverNote": null
+    },
+    {
+      "id": "archive-74",
+      "title": "Sargardoon",
+      "cover": "images/new/sargardoon.jpg",
+      "duration": "3:58",
+      "file": "https://visit1.navahang.net/media/2025/mp3/05/hq/Mehrad%20Hidden%20&%20Kaviano%20-%20Sargardoon.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Kaviano",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2025-05-28",
+      "coverNote": null
+    },
+    {
+      "id": "archive-75",
+      "title": "Heart Shaped Box (Cover)",
+      "cover": "images/new/Heart-Shaped-Box.jpg",
+      "duration": "3:09",
+      "file": "https://visit1.navahang.net/media/2025/mp3/07/hq/Mehrad%20Hidden%20-%20Heart%20Shaped%20Box%20(Cover).mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2025-07-13",
+      "coverNote": null
+    },
+    {
+      "id": "archive-76",
+      "title": "Khodaye Binahayat",
+      "cover": "images/new/Khodaye-Binahayat.jpg",
+      "duration": "3:51",
+      "file": "https://visit1.navahang.net/media/2025/mp3/07/hq/Mehrad%20Hidden%20-%20Khodaye%20Binahayat.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2025-07-21",
+      "coverNote": null
+    },
+    {
+      "id": "archive-77",
+      "title": "Hamoomi",
+      "cover": "images/new/hamoomi.jpeg",
+      "duration": "4:48",
+      "file": "https://musictaj.musitraf.com/song404/tabstn/Mehrad%20idden%20-%20Hamoomi%20(128).mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "NAVA",
+        "Farbod Mehr"
+      ],
+      "releaseDate": "2025-09-26",
+      "coverNote": null
+    },
+    {
+      "id": "archive-78",
+      "title": "In Shahr",
+      "cover": "images/new/inshahr.jpeg",
+      "duration": "4:22",
+      "file": "http://tarafdari.com/sites/default/files/contents/user753636/content-sound/01._mehrad_hidden_kaviano_-_in_shahr.mp3",
+      "albumId": null,
+      "album": "تک‌آهنگ / همکاری",
+      "releaseType": "single",
+      "artists": [
+        "Kaviano",
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2025-12-17",
+      "coverNote": null
+    },
+    {
+      "id": "archive-be-yadet",
+      "title": "Be Yadet",
+      "cover": "images/new/be-yadet.jpg",
+      "duration": "4:29",
+      "file": "https://dl.ir-song.com/Music/2026/11/Mehrad%20Hidden/Mehrad%20Hidden%20%E2%80%93%20Be%20Yadet.mp3",
+      "albumId": null,
+      "album": "Single",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Amirali",
+        "TEHRAN"
+      ],
+      "releaseDate": "2026-11-13",
+      "coverNote": "کاور انتشار به یادت"
+    },
+    {
+      "id": "archive-kheyli-vaghte",
+      "title": "Kheyli Vaghte",
+      "cover": "images/new/kheyli-vaghte.jpg",
+      "duration": "4:13",
+      "file": null,
+      "albumId": null,
+      "album": "Single",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "NAVA"
+      ],
+      "releaseDate": "2026-03-20",
+      "coverNote": ""
+    },
+    {
+      "id": "archive-fooroodgah",
+      "title": "Fooroodgah (HEEN's Reinterpretation)",
+      "cover": "images/new/fooroodgah.jpg",
+      "duration": "3:27",
+      "file": null,
+      "albumId": null,
+      "album": "Single",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "HEEN"
+      ],
+      "releaseDate": "2026-08-28",
+      "coverNote": ""
+    },
+    {
+      "id": "archive-old-money",
+      "title": "Old Money",
+      "cover": "images/new/old-money.jpg",
+      "duration": "4:14",
+      "file": null,
+      "albumId": null,
+      "album": "Single / Z",
+      "releaseType": "single",
+      "artists": [
+        "Z",
+        "Alireza JJ",
+        "Mehrad Hidden",
+        "Sohrab MJ"
+      ],
+      "releaseDate": "2026-10-21",
+      "coverNote": ""
+    },
+    {
+      "id": "archive-bara-hamishe",
+      "title": "Bara Hamishe",
+      "cover": "images/new/bara-hamishe.jpg",
+      "duration": "5:55",
+      "file": null,
+      "albumId": null,
+      "album": "Single / Z",
+      "releaseType": "single",
+      "artists": [
+        "Z",
+        "Alireza JJ",
+        "Mehrad Hidden",
+        "Sohrab MJ",
+        "Nassim"
+      ],
+      "releaseDate": "2026-10-21",
+      "coverNote": ""
+    },
+    {
+      "id": "archive-to-hamishe-bekhand",
+      "title": "To Hamishe Bekhand",
+      "cover": "images/new/to-hamishe-bekhand.jpg",
+      "duration": "3:30",
+      "file": null,
+      "albumId": null,
+      "album": "Single",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Tara Salahi",
+        "HEEN"
+      ],
+      "releaseDate": "2026-10-30",
+      "coverNote": ""
+    },
+    {
+      "id": "archive-oof",
+      "title": "Oof",
+      "cover": "images/fav/favmain.png",
+      "duration": "4:02",
+      "file": null,
+      "albumId": null,
+      "album": "Single",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden",
+        "Saman Wilson",
+        "Sohrab MJ",
+        "Moody Moussavi"
+      ],
+      "releaseDate": "2022-09-01",
+      "coverNote": ""
+    },
+    {
+      "id": "archive-rakab",
+      "title": "Rakab",
+      "cover": "images/fav/favmain.png",
+      "duration": "4:36",
+      "file": null,
+      "albumId": null,
+      "album": "Single",
+      "releaseType": "single",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": "2023-07-07",
+      "coverNote": ""
+    }
+  ],
+  "albums": [
+    {
+      "id": "toonel vol1",
+      "title": "Toonel, Vol. 1",
+      "year": "2017",
+      "description": "",
+      "cover": "images/albom/Toonel-Vol-1.jpeg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Rooz Az No",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "2:56",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-rooz-az-no-music303.com.mp3?_gl=1*c3xcsc*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Farmoon",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "7:50",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-farmoon-music303.com.mp3?_gl=1*17n80j5*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "Dardesar",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "5:51",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/Mehrad-Hidden-Dardesar-music303.com.mp3?_gl=1*17n80j5*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Baazi",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "4:35",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-baazi-music303.com.mp3?_gl=1*17n80j5*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Rassek"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Miresam",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "4:57",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-miresam-music303.com.mp3?_gl=1*bzjmq8*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Sohrab MJ"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 6,
+          "title": "Ghatari",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "3:48",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/Mehrad-Hidden-Ghatari-music303.com.mp3?_gl=1*bzjmq8*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Zakhmi"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 7,
+          "title": "Khabari Nis",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "4:36",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/Mehrad-Hidden-Khabari-Nis-music303.com.mp3?_gl=1*bzjmq8*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Sijal"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 8,
+          "title": "Ghol Midam",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "5:33",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-ghol-midam-music303.com.mp3?_gl=1*17sul5p*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Zakhmi"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 9,
+          "title": "Favaran",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "5:04",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-favaran-music303.com.mp3?_gl=1*17sul5p*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Zakhmi",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 10,
+          "title": "Chenar",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "4:34",
+          "file": "https://dl.faz2music.ir/download/3485753/10-%20Mehrad%20Hidden%20-%20Chenar%20(Ft.%20Zakhmi)%20[320].mp3",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Zakhmi"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 11,
+          "title": "Kojayi",
+          "cover": "images/albom/Toonel-Vol-1.jpeg",
+          "duration": "5:40",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-kojayi-music303.com.mp3?_gl=1*17q17gr*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA5NTckajQkbDAkaDA.",
+          "albumId": "toonel vol1",
+          "album": "Toonel, Vol. 1",
+          "albumYear": "2017",
+          "artists": [
+            "Mehrad Hidden",
+            "Canis"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/toonel vol1/toonel-vol1.html",
+      "artists": [
+        "Mehrad Hidden",
+        "Canis",
+        "Saman Wilson",
+        "Sijal",
+        "Zakhmi"
+      ]
+    },
+    {
+      "id": "bozorg",
+      "title": "Bozorg, Vol. 2",
+      "year": "2015",
+      "description": "",
+      "cover": "images/albom/Bozorg-Vol-2.jpeg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Berizam Beham",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "3:51",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/05.Bozorg%20-%20Berizam%20Beham.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Bitab",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:33",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/01.Bozorg%20-%20Bitab.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "Bozorg",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "6:15",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/16.Bozorg%20-%20Bozorg%20(Ft%20Arash%20Dara).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Eloel",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "3:55",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/14.Bozorg%20-%20Eloel.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Emrooz Na",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "3:41",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/11.Bozorg%20-%20Emrooz%20Na%20(Ft%20Kiarash).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Kiarash"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 6,
+          "title": "Farda",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "3:34",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/02.Bozorg%20-%20Farda.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 7,
+          "title": "Ghermez",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:25",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/10.Bozorg%20-%20Ghermez%20(Ft%20Tara).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Tara Salahi"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 8,
+          "title": "Golagha",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:19",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/07.Bozorg%20-%20Golagha.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 9,
+          "title": "Haaram",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "5:13",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/06.Bozorg%20-%20Haaram%20(Ft%20Sohrab%20MJ).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Sohrab MJ"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 10,
+          "title": "Hamin.K.Ha",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:49",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/13.Bozorg%20-%20Hamin.K.Ha%20(Ft%20Sohrab%20MJ).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Sohrab MJ"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 11,
+          "title": "Kaafi Nis",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "3:34",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/03.Bozorg%20-%20Kaafi%20Nist.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 12,
+          "title": "Khorshid",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "5:09",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/15.Bozorg%20-%20Khorshid%20(Ft%20Arash%20Dara%20&%20Tara).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Tara Salahi",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 13,
+          "title": "Pasho",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "5:08",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/08.Bozorg%20-%20Pasho%20(Ft%20Arash%20Dara).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 14,
+          "title": "Poshtdast",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:26",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/18.Bozorg%20-%20Posht%20Dast%20(Ft%20Sohrab%20MJ).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Sohrab MJ"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 15,
+          "title": "Sheyda",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "5:18",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/19.Bozorg%20-%20Sheyda%20(Ft%20Siamak).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Siamak"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 16,
+          "title": "Taa Tah",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:20",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/04.Bozorg%20-%20Taa%20Tah.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 17,
+          "title": "Tond Naro",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:41",
+          "file": "https://dl.ememay.ir/Music/Mehrad-Hidden/Bozorg-Vol.2/Tond-Naro-Mehrad-Hidden-Saman-Wilson-320.mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 18,
+          "title": "Vaysa",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:50",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/17.Bozorg%20-%20Vaysa%20(Ft%20Arash%20Dara).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 19,
+          "title": "Yeki Dige",
+          "cover": "images/albom/Bozorg-Vol-2.jpeg",
+          "duration": "4:32",
+          "file": "https://dl.songcast.ir/%D8%A2%D9%84%D8%A8%D9%88%D9%85%20%D9%87%D8%A7/Bozorg/09.Bozorg%20-%20Yeki%20Dige%20(Ft%20Arash%20Dara).mp3",
+          "albumId": "bozorg",
+          "album": "Bozorg, Vol. 2",
+          "albumYear": "2015",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/bozorg/bozorg-vol2.html",
+      "artists": [
+        "Mehrad Hidden",
+        "Saman Wilson",
+        "Sohrab MJ"
+      ]
+    },
+    {
+      "id": "sefr",
+      "title": "Sefr",
+      "year": "2018",
+      "description": "",
+      "cover": "images/albom/sefr.jpg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Sefr",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "3:11",
+          "file": "https://dl.mahanmusic.net/album/Hidden/01.%20Mehrad%20Hidden%20-%20Sefr-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Ghesse",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "3:36",
+          "file": "https://dl.mahanmusic.net/album/Hidden/02.%20Mehrad%20Hidden%20-%20Ghesse-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "Oon Rooz Hichvaght Nemiad",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "4:40",
+          "file": "https://dl.mahanmusic.net/album/Hidden/03.%20Mehrad%20Hidden%20-%20Oon%20Rooz%20Hichvaght%20Nemiad-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Maar",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "4:53",
+          "file": "https://dl.mahanmusic.net/album/Hidden/04.%20Mehrad%20Hidden%20-%20Maar-128.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Gorgo Mish Pt 1",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "8:15",
+          "file": "https://dl.mahanmusic.net/album/Hidden/05.%20Mehrad%20Hidden%20-%20Gorgo%20Mish%20Pt%201-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 6,
+          "title": "Gorgo Mish Pt 2",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "5:33",
+          "file": "https://dl.mahanmusic.net/album/Hidden/06.%20Mehrad%20Hidden%20-%20Gorgo%20Mish%20Pt%202-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 7,
+          "title": "Barf",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "4:46",
+          "file": "https://dl.mahanmusic.net/album/Hidden/07.%20Mehrad%20Hidden%20-%20Barf-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 8,
+          "title": "Az Aval",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "3:22",
+          "file": "https://dl.mahanmusic.net/album/Hidden/08.%20Mehrad%20Hidden%20-%20Az%20Aval-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 9,
+          "title": "Naa Ashna",
+          "cover": "images/albom/sefr.jpg",
+          "duration": "4:40",
+          "file": "https://dl.mahanmusic.net/album/Hidden/09.%20Mehrad%20Hidden%20-%20Naa%20Ashna-320.mp3",
+          "albumId": "sefr",
+          "album": "Sefr",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/sefr/sefr.html",
+      "artists": [
+        "Mehrad Hidden"
+      ]
+    },
+    {
+      "id": "zoozanaghe",
+      "title": "Zoozanaghe",
+      "year": "2022",
+      "description": "",
+      "cover": "images/albom/Zoozanaghe.jpeg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Kalaghpar",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "1:48",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Kalaghpar-(Intro)-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Hezar",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:06",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Hezar-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "Raftam Too Delesh",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:36",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Raftam-Too-Delesh-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Cheap",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:40",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Cheap-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Aramesh",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:45",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Aramesh-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 6,
+          "title": "Kaj",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:53",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Kaj-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 7,
+          "title": "Lalai",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:38",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Lalai-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 8,
+          "title": "Bill",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:11",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Bill-music303.com.mp3?_gl=1*eevpbq*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 9,
+          "title": "Khaheshan",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:04",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Khaheshan-music303.com.mp3?_gl=1*10xjhrv*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 10,
+          "title": "Psycho Salam",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:27",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Psycho-Salam-music303.com.mp3?_gl=1*10xjhrv*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 11,
+          "title": "Jahel",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "4:57",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Jahel-music303.com.mp3?_gl=1*10xjhrv*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 12,
+          "title": "Dan Dan",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "3:51",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Dan-Dan-music303.com.mp3?_gl=1*10xjhrv*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 13,
+          "title": "Shanbe",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "4:07",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Shanbe-music303.com.mp3?_gl=1*10xjhrv*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 14,
+          "title": "Tolou",
+          "cover": "images/albom/Zoozanaghe.jpeg",
+          "duration": "2:30",
+          "file": "https://dl.music303.com/music303/album/rock/moodymousavi/320/Mehrad-Hidden-Moody-Moussavi-Tolou-music303.com.mp3?_gl=1*10xjhrv*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTM1MTkkajYwJGwwJGgw",
+          "albumId": "zoozanaghe",
+          "album": "Zoozanaghe",
+          "albumYear": "2022",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/zoozanaghe/zoozanaghe.html",
+      "artists": [
+        "Mehrad Hidden",
+        "Saman Wilson",
+        "Shayea"
+      ]
+    },
+    {
+      "id": "toonel vol2",
+      "title": "Toonel, Vol. 2",
+      "year": "2020",
+      "description": "",
+      "cover": "images/albom/Toonel-Vol-2.jpeg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Solhe Daroon Va Ashti Ba Oonvar",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "4:04",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/01%20Solhe%20Daroon%20Va%20Ashti%20Ba%20Oonvar%20-%20Intro%20FT%20pozx.mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Pozx"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Raha",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "4:59",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/02%20Raha%20(Ft%20%20Arash%20Dara).mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "Ghal'e",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "5:38",
+          "file": "https://xx.sahand-music.ir/Archive/M/Mehrad%20Hidden/Mehrad%20Hidden%20-%20Toonel%202/Mehrad%20Hidden%20-%20Toonel%202/03%20%20Ghale%20(Ft.%20Shayea).mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Shayea"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Siyah",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "5:53",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/04%20Siyah%20(Ft.%20Saman%20Wilson).mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Fooroodgah",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "6:20",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/05%20Fooroodgah%20(Ft.%20Zakhmi%20&%20Canis).mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Canis",
+            "Zakhmi"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 6,
+          "title": "Baare Akhar",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "4:57",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/06%20Baare%20Akhar%20(Ft.%20Amirali).mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Amirali"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 7,
+          "title": "Sabok",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "5:00",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/07%20Sabok.mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 8,
+          "title": "Tiz",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "3:33",
+          "file": null,
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track",
+          "dataNote": "لینک فایل در منبع اصلی اشتباهاً با Kiye یکی است؛ لینک حدسی جایگزین نشده."
+        },
+        {
+          "id": 9,
+          "title": "Kiye",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "3:33",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/09%20Kiye%20(Ft.%20Saman%20Wilson%20&%20Sohrab%20MJ).mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Saman Wilson",
+            "Sohrab MJ"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 10,
+          "title": "Ejdeha",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "3:19",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/10%20Ejdeha.mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 11,
+          "title": "Raftam",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "3:36",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/11%20Raftam.mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 12,
+          "title": "Arezoo",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "11:37",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/12%20Arezoo%20(Ft.%20Arash%20Dara%20&%20Tara%20Salahi).mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Tara Salahi",
+            "Arash Dara"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 13,
+          "title": "Khabari Nist",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "4:35",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/13%20Khabari%20Nist%20(Ft%20Sijal)%20[%20Acoustic%20Version%20].mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden",
+            "Sijal"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 14,
+          "title": "Raftam",
+          "cover": "images/albom/Toonel-Vol-2.jpeg",
+          "duration": "3:36",
+          "file": "https://dl.bandmusic.ir/files/mp3/s1/14%20Raftam%20[Acoustic%20Version].mp3",
+          "albumId": "toonel vol2",
+          "album": "Toonel, Vol. 2",
+          "albumYear": "2020",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/toonel vol2/toonel-vol2.html",
+      "artists": [
+        "Mehrad Hidden",
+        "Canis",
+        "Saman Wilson",
+        "Shayea",
+        "Sijal",
+        "Sohrab MJ",
+        "Zakhmi"
+      ]
+    },
+    {
+      "id": "sallakh",
+      "title": "Sallakh",
+      "year": "2018",
+      "description": "",
+      "cover": "images/albom/sallakh.jpg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Lotfan Berid Aghab",
+          "cover": "images/albom/sallakh.jpg",
+          "duration": "2:03",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/Mehrad-Hidden-Lotfan-Berid-Aghab-music303.com.mp3?_gl=1*3nd5h6*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA2ODckajYwJGwwJGgw",
+          "albumId": "sallakh",
+          "album": "Sallakh",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Porteghalia",
+          "cover": "images/albom/sallakh.jpg",
+          "duration": "2:40",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-porteghalia-music303.com.mp3?_gl=1*1g3xx9z*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA2ODckajYwJGwwJGgw",
+          "albumId": "sallakh",
+          "album": "Sallakh",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "30K",
+          "cover": "images/albom/sallakh.jpg",
+          "duration": "3:33",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-30k-music303.com.mp3?_gl=1*cxf4kh*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA3NjYkajU0JGwwJGgw",
+          "albumId": "sallakh",
+          "album": "Sallakh",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Bachehaye Bandare Khamir",
+          "cover": "images/albom/sallakh.jpg",
+          "duration": "1:45",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-bachehaye-bandar-khamir-music303.com.mp3?_gl=1*n8gf8q*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA3NjYkajU0JGwwJGgw",
+          "albumId": "sallakh",
+          "album": "Sallakh",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Zangule",
+          "cover": "images/albom/sallakh.jpg",
+          "duration": "1:29",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-Zangoole-music303.com.mp3?_gl=1*n8gf8q*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA3NjYkajU0JGwwJGgw",
+          "albumId": "sallakh",
+          "album": "Sallakh",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 6,
+          "title": "Qeshm",
+          "cover": "images/albom/sallakh.jpg",
+          "duration": "1:01",
+          "file": "https://dl.music303.com/music303/single/rap/mehradhidden/320/mehrad-hidden-gheshm-music303.com.mp3?_gl=1*n8gf8q*_ga*MTMwOTk4Mjc1NC4xNzU3NTA5OTEx*_ga_7DC8Y8ZT0Q*czE3NTc1OTAxNTQkbzIkZzEkdDE3NTc1OTA3NjYkajU0JGwwJGgw",
+          "albumId": "sallakh",
+          "album": "Sallakh",
+          "albumYear": "2018",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/sallakh/sallakh.html",
+      "artists": [
+        "Mehrad Hidden"
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": "Pizza",
+      "year": "2024",
+      "description": "",
+      "cover": "images/albom/Pizza.jpeg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Romania",
+          "cover": "images/albom/Pizza.jpeg",
+          "duration": "4:17",
+          "file": "https://dl.pmcmusic.tv/1403/03/Album%20Shayea%C2%A0&%C2%A0Mehrad%20Hidden%20-%20Pizza/Mehrad%20Hidden%20%26%20Shayea%20-%20Romania.mp3",
+          "albumId": "pizza",
+          "album": "Pizza",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden",
+            "Shayea"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Bala Dastim",
+          "cover": "images/albom/Pizza.jpeg",
+          "duration": "3:35",
+          "file": "https://dl.pmcmusic.tv/1403/03/Album%20Shayea%C2%A0&%C2%A0Mehrad%20Hidden%20-%20Pizza/Mehrad%20Hidden%20%26%20Shayea%20-%20Bala%20Dastim.mp3",
+          "albumId": "pizza",
+          "album": "Pizza",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden",
+            "Shayea"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "Be Name Khoda",
+          "cover": "images/albom/Pizza.jpeg",
+          "duration": "3:18",
+          "file": "https://dl.pmcmusic.tv/1403/03/Album%20Shayea%C2%A0&%C2%A0Mehrad%20Hidden%20-%20Pizza/Mehrad%20Hidden%20%26%20Shayea%20-%20Be%20Name%20Khoda.mp3",
+          "albumId": "pizza",
+          "album": "Pizza",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden",
+            "Shayea"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Bekhand",
+          "cover": "images/albom/Pizza.jpeg",
+          "duration": "4:34",
+          "file": "https://dl.pmcmusic.tv/1403/03/Album%20Shayea%C2%A0&%C2%A0Mehrad%20Hidden%20-%20Pizza/Mehrad%20Hidden%20%26%20Shayea%20-%20Bekhand.mp3",
+          "albumId": "pizza",
+          "album": "Pizza",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden",
+            "Shayea"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Seyl 2",
+          "cover": "images/albom/Pizza.jpeg",
+          "duration": "5:17",
+          "file": "https://dl.pmcmusic.tv/1403/03/Album%20Shayea%C2%A0&%C2%A0Mehrad%20Hidden%20-%20Pizza/Mehrad%20Hidden%20%26%20Shayea%20-%20Seyl%202.mp3",
+          "albumId": "pizza",
+          "album": "Pizza",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden",
+            "Shayea"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 6,
+          "title": "Pizza",
+          "cover": "images/albom/Pizza.jpeg",
+          "duration": "3:57",
+          "file": "https://dl.pmcmusic.tv/1403/03/Album%20Shayea%C2%A0&%C2%A0Mehrad%20Hidden%20-%20Pizza/Mehrad%20Hidden%20%26%20Shayea%20-%20Pizza.mp3",
+          "albumId": "pizza",
+          "album": "Pizza",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden",
+            "Shayea"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/pizza/pizza.html",
+      "artists": [
+        "Mehrad Hidden",
+        "Shayea"
+      ]
+    },
+    {
+      "id": "alavis2",
+      "title": "Alavis 2",
+      "year": "2024",
+      "description": "",
+      "cover": "images/albom/Alavis-2.jpg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Come What May",
+          "cover": "images/albom/Alavis-2.jpg",
+          "duration": "4:27",
+          "file": "https://dl.solahangs.com/Album/1403/05/Mehrad%20Hidden/320/01.Mehrad%20Hidden%20%26%20Heen%20-%20Come%20What%20May%20%28320%29.mp3",
+          "albumId": "alavis2",
+          "album": "Alavis 2",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Dream Gone Wrong",
+          "cover": "images/albom/Alavis-2.jpg",
+          "duration": "5:17",
+          "file": "https://dl.solahangs.com/Album/1403/05/Mehrad%20Hidden/320/02.Mehrad%20Hidden%20%26%20Heen%20-%20Dream%20Gone%20Wrong%20%28320%29.mp3",
+          "albumId": "alavis2",
+          "album": "Alavis 2",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 3,
+          "title": "Games",
+          "cover": "images/albom/Alavis-2.jpg",
+          "duration": "4:07",
+          "file": "https://dl.solahangs.com/Album/1403/05/Mehrad%20Hidden/320/03.Mehrad%20Hidden%20%26%20Heen%20-%20Games%20%28320%29.mp3",
+          "albumId": "alavis2",
+          "album": "Alavis 2",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 4,
+          "title": "Come What May (Piano Version)",
+          "cover": "images/albom/Alavis-2.jpg",
+          "duration": "3:04",
+          "file": "https://dl.solahangs.com/Album/1403/05/Mehrad%20Hidden/320/04.Mehrad%20Hidden%20%26%20Heen%20-%20Come%20What%20May%20%28Piano%20Version%29%20%28320%29.mp3",
+          "albumId": "alavis2",
+          "album": "Alavis 2",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 5,
+          "title": "Round And Round",
+          "cover": "images/albom/Alavis-2.jpg",
+          "duration": "5:00",
+          "file": "https://dl.solahangs.com/Album/1403/05/Mehrad%20Hidden/320/05.Mehrad%20Hidden%20%26%20Heen%20-%20Round%20and%20Round%20%28320%29.mp3",
+          "albumId": "alavis2",
+          "album": "Alavis 2",
+          "albumYear": "2024",
+          "artists": [
+            "Mehrad Hidden",
+            "HEEN"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/alavis2/alavis2.html",
+      "artists": [
+        "Mehrad Hidden",
+        "HEEN"
+      ]
+    },
+    {
+      "id": "alavis1",
+      "title": "Alavis 1",
+      "year": "2021",
+      "description": "",
+      "cover": "images/albom/Alavis-1.jpg",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Riona",
+          "cover": "images/albom/Alavis-1.jpg",
+          "duration": "5:33",
+          "file": "https://dl.seesound.ir/Music/Hip-Hop/Mehrad%20Hidden/Album/Alavis/Mehrad%20Hidden%20-%20Riona%20(Ft.%20Heen).mp3",
+          "albumId": "alavis1",
+          "album": "Alavis 1",
+          "albumYear": "2021",
+          "artists": [
+            "Mehrad Hidden",
+            "Heen"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        },
+        {
+          "id": 2,
+          "title": "Ciara",
+          "cover": "images/albom/Alavis-1.jpg",
+          "duration": "4:45",
+          "file": "https://dl.seesound.ir/Music/Hip-Hop/Mehrad%20Hidden/Album/Alavis/Mehrad%20Hidden%20%20-%20Ciara%20(Ft.%20Heen).mp3",
+          "albumId": "alavis1",
+          "album": "Alavis 1",
+          "albumYear": "2021",
+          "artists": [
+            "Mehrad Hidden",
+            "HEEN"
+          ],
+          "releaseDate": null,
+          "releaseType": "album_track"
+        }
+      ],
+      "path": "pages/alavis1/alavis1.html",
+      "artists": [
+        "Mehrad Hidden",
+        "HEEN"
+      ]
+    }
+  ],
+  "metadata": {
+    "artist": "Mehrad Hidden",
+    "lastChecked": "2026-11-26",
+    "sourceArchive": "Original hidden_music.rar (main track list + all album page track lists)",
+    "externalResearch": "Public artist/distribution catalogues checked through 2026-11-26",
+    "notes": [
+      "Durations and direct MP3 URLs are retained only where supplied in the original project or verified metadata.",
+      "Newly discovered releases without a verified direct audio URL are listed with file=null and are not falsely shown as playable.",
+      "Where an official cover was not present in the source project, the artist image is used as a clearly noted fallback.",
+      "The original source contained two entries (Tabestoon / Tabstoon Kotahe) pointing to the same MP3; these were consolidated.",
+      "The Toonel Vol. 2 track Tiz pointed to the exact same MP3 as Kiye in the source archive; its playback link is disabled rather than guessed.",
+      "A few recent releases have metadata but no verified direct MP3 URL in the source archive; these entries remain non-playable until a legitimate listening URL is supplied.",
+      "Zedbazi.com is a fan-maintained archive, not an official artist site; its track pages are used only for the displayed credits, dates, durations and artwork metadata.",
+      "Three additional catalogue singles (Alavis, Oof, Rakab) were missing from the original site track array and have been added as metadata-only entries; no audio URL was invented.",
+      "Old Money and Bara Hamishe are dated 21 October 2026 in the Zedbazi.com fan archive; some streaming catalogue listings show 20 October 2026. The project uses the archive-page date and does not hide the discrepancy.",
+      "Be Yadet is displayed in Latin transliteration only; its verified duration is 4:29.",
+      "Additional releases after In Shahr: Kheyli Vaghte (4:13), Fooroodgah (3:27), Old Money (4:14), Bara Hamishe (5:55), and To Hamishe Bekhand (3:30).",
+      "Oof (4:02) and Rakab (4:36) were added as missing catalogue singles.",
+      "Newly added metadata-only tracks have no verified direct MP3 URL in the supplied project; they remain listed with file=null rather than using guessed audio links."
+    ],
+    "researchSources": [
+      {
+        "name": "Radeeeef artist discography",
+        "url": "https://radeeeef.com/fa/artists/mehrad-hidden",
+        "supports": "Album and single catalogue, 2025–2026 release list and artist credits."
+      },
+      {
+        "name": "Apple Music — To Hamishe Bekhand",
+        "url": "https://music.apple.com/us/album/to-hamishe-bekhand-single/6830874764",
+        "supports": "Artists and 30 October 2026 release date."
+      },
+      {
+        "name": "Amazon Music — Mehrad Hidden",
+        "url": "https://music.amazon.de/artists/B0161FJT1S/mehrad-hidden",
+        "supports": "Be Yadet listing and 14 November 2026 release display; the date differs by one day from Persian music sites."
+      },
+      {
+        "name": "RapCity release post",
+        "url": "https://rapstat.live/fa/artist/mehrad-hidden",
+        "supports": "Latest releases through October 2026."
+      },
+      {
+        "name": "Mehrad Hidden Instagram post mirror",
+        "url": "https://imginn.com/p/Dev9NrDER1n/",
+        "supports": "Z project announcement and credits for Old Money and Bara Hamishe."
+      },
+      {
+        "name": "Qobuz — Fooroodgah",
+        "url": "https://www.qobuz.com/us-en/album/fooroodgah-mehrad-hidden/m8c9dxutvubcs",
+        "supports": "Fooroodgah version, artists, duration and 28 August 2026 release."
+      },
+      {
+        "name": "Zedbazi fan archive — Old Money and Bara Hamishe track pages",
+        "url": "https://www.zedbazi.com/tracks/old-money/",
+        "supports": "Track dates, cover artwork, duration, artist credits and production credits for the two Z releases."
+      },
+      {
+        "name": "Qobuz — Kheyli Vaghte",
+        "url": "https://www.qobuz.com/se-en/album/kheyli-vaghte-mehrad-hidden-amp-nava/v4xbl3cx8opqi",
+        "supports": "Release date, artist credits and exact duration 4:13."
+      },
+      {
+        "name": "Qobuz — Fooroodgah",
+        "url": "https://www.qobuz.com/us-en/album/fooroodgah-mehrad-hidden/m8c9dxutvubcs",
+        "supports": "Release date, artist credits and exact duration 3:27."
+      },
+      {
+        "name": "Soundcharts — Old Money",
+        "url": "https://soundcharts.com/en/song/b3144963-fb55-438f-9369-3dfb85d8a13b",
+        "supports": "Old Money duration 4:14 and artist credits."
+      },
+      {
+        "name": "Spotify / RapStat — To Hamishe Bekhand",
+        "url": "https://open.spotify.com/embed/artist/0jCVTRvQkILbJvpviTpvd1?theme=0",
+        "supports": "Artist credits and duration 3:30."
+      },
+      {
+        "name": "Spotify / RapStat — Bara Hamishe",
+        "url": "https://www.mystreamcount.com/track/6SdjZbkFPRpfdyflGcdRkk",
+        "supports": "Artist credits and release date; duration 5:55 cross-checked on Spotify track listing."
+      },
+      {
+        "name": "Last.fm — Be Yadet",
+        "url": "https://www.last.fm/music/Mehrad+Hidden/Be+Yadet",
+        "supports": "Exact duration 4:29."
+      },
+      {
+        "name": "Qobuz — Oof",
+        "url": "https://www.qobuz.com/ie-en/album/oof-mehrad-hidden-feat-saman-wilson-sohrab-mj-and-moody-moussavi/hjkskodrgjkob",
+        "supports": "Exact duration 4:02 and release date."
+      },
+      {
+        "name": "Qobuz — Rakab",
+        "url": "https://www.qobuz.com/se-en/album/rakab-mehrad-hidden/t8vzyy3q3oreb",
+        "supports": "Exact duration 4:36 and release date."
+      }
+    ],
+    "releaseDateNote": "Be Yadet: Persian music sites show 13 November 2026; Amazon Music shows 14 November 2026. The archive uses 13 November as the local release date and retains this discrepancy in the metadata. Old Money and Bara Hamishe: the Zedbazi.com archive pages show 21 October 2026, while some streaming catalogue listings show 20 October 2026; the archive uses 21 October."
+  }
+}

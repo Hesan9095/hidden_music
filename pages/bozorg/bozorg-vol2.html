@@ -1,101 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مهراد هیدن - Bozorg, Vol. 2</title>
-    <link rel="stylesheet" href="../styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/png" href="../../images/fav/bozorg.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0e">
+<meta name="description" content="ترک‌لیست آلبوم Bozorg, Vol. 2 از مهراد هیدن">
+<title>Bozorg, Vol. 2 — Mehrad Hidden</title>
+<link rel="icon" href="../../images/fav/favmain.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
 </head>
-<body>
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <nav class="nav">
-                <div class="nav-brand">
-                    <a class="brandlink" href="../../index.html">
-                        <h1 class="brand-title">Mehrad Hidden</h1>
-                    </a>
-                </div>
-                <div class="nav-search">
-                    <div class="search-bar">
-                        <input type="text" id="searchInput" placeholder="جستجوی آهنگ..." class="search-input">
-                        <button class="search-btn" onclick="performSearch()">🔍</button>
-                    </div>
-                    <div class="search-results" id="searchResults"></div>
-                </div>
-                <div class="nav-links">
-                    <a href="../../index.html#home" class="nav-link">خانه</a>
-                    <a href="../../index.html#albums" class="nav-link">آلبوم‌ها</a>
-                    <a href="../../index.html#all-tracks" class="nav-link">آهنگ‌ها</a>
-                    <a href="../../index.html#about" class="nav-link">درباره</a>
-                </div>
-                <div class="mobile-menu-btn" onclick="toggleMobileMenu()">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Album Page -->
-    <section class="album-page">
-        <div class="container">
-            <div class="album-header">
-                <img src="../../images/albom/Bozorg-Vol-2.jpeg" alt="Bozorg-Vol-2" class="album-cover-large">
-                <h2 class="album-title">Bozorg, Vol. 2</h2>
-                <p class="album-year">2015</p>
-                <p class="album-description">آلبوم بزرگ 2 در سال 1394 توسط مهراد هیدن و سامان ویلسون با همکاری تارا و ارش دارا و سهراب ام جی و کیارش و سیامک به عنوان خوانندگان مهمان انتشار یافت. بیشتر ترک های این آلبوم حالت انگیزشی دارد.</p>
-            </div>
-            <div class="album-tracks">
-                <div class="tracks-header">
-                    <div class="track-number">#</div>
-                    <div class="track-title-header">عنوان</div>
-                    <div class="track-duration-header">مدت زمان</div>
-                </div>
-                <div class="album-tracks-list" id="albumTracksList">
-                    <!-- آهنگ‌ها از JavaScript لود می‌شوند -->
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Music Player -->
-    <div class="music-player" id="musicPlayer">
-        <div class="container">
-            <div class="player-content">
-                <div class="current-track">
-                    <img src="/placeholder.svg?height=60&width=60" alt="Current Track" class="current-cover" id="currentCover">
-                    <div class="current-info">
-                        <h6 class="current-title" id="currentTitle">آهنگ انتخاب نشده</h6>
-                        <a id="downloadBtn" href="#" class="btn btn-download" download>دانلود آهنگ</a>
-                    </div>
-                </div>
-                <div class="player-controls">
-                    <button class="control-btn" onclick="prevTrack()">⏮</button>
-                    <button class="control-btn play-pause-btn" onclick="togglePlayPause()" id="playPauseBtn">▶</button>
-                    <button class="control-btn" onclick="nextTrack()">⏭</button>
-                </div>
-                <div class="player-progress">
-                    <span class="time-current" id="currentTime">0:00</span>
-                    <div class="progress-bar" id="progressBar">
-                        <div class="progress-fill" id="progressFill"></div>
-                    </div>
-                    <span class="time-duration" id="duration">0:00</span>
-                    <div class="volume-control">
-                        <span class="volume-icon">🔊</span>
-                        <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Audio Element -->
-    <audio id="audioPlayer" preload="metadata"></audio>
-
-    <script src="bozorg-script.js"></script>
-</body>
-</html>
+<body data-page="album" data-album="bozorg" data-base="../../">
+<header class="site-header"><div class="nav-wrap">
+<a class="brand" href="../../index.html"><img class="brand-logo" src="../../images/mh-logo.svg" alt="Mehrad Hidden"><span>MEHRAD <b>HIDDEN</b></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+<nav id="mainNav">
+<a href="../../index.html#home">خانه</a>
+<a href="../../index.html#albums">آلبوم‌ها</a>
+<a href="../../index.html#latest">تازه‌ها</a>
+<a href="../../index.html#archive">آرشیو</a>
+<a href="../../index.html#about">درباره</a>
+</nav>
+<label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="جستجوی آهنگ یا آلبوم..." autocomplete="off"><kbd>Enter</kbd><div id="searchResults" class="search-results"></div></label>
+</div></header>
+<main><div id="albumRoot"></div></main>
+<footer><span>© <span id="year"></span> MEHRAD HIDDEN ARCHIVE</span><span>MADE FOR THE LOVE OF MUSIC</span></footer>
+<div class="player" id="musicPlayer" aria-label="پخش‌کننده موسیقی"><div class="player-main">
+<div class="now-playing"><img id="currentCover" src="../../images/fav/favmain.png" alt=""><div><small>NOW PLAYING</small><strong id="currentTitle">آهنگی انتخاب نشده</strong><a id="downloadBtn" href="#" target="_blank" rel="noopener" download>دانلود آهنگ ↗</a></div></div>
+<div class="player-center"><div class="controls"><button id="prevBtn" aria-label="قبلی">|◀</button><button id="playBtn" class="play-btn" aria-label="پخش">▶</button><button id="nextBtn" aria-label="بعدی">▶|</button></div><div class="timeline"><span id="currentTime">0:00</span><input id="seekBar" type="range" min="0" max="1000" value="0" aria-label="موقعیت پخش"><span id="duration">0:00</span></div></div>
+<div class="player-extra"><span>VOLUME</span><input id="volumeSlider" type="range" min="0" max="1" step=".01" value=".8"><button id="closePlayer" aria-label="بستن پخش‌کننده">×</button></div></div></div>
+<audio id="audioPlayer" preload="metadata"></audio><div id="toast" class="toast" role="status"></div>
+<script src="../../data.js"></script>
+<script src="../../app.js"></script>
+</body></html>
