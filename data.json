@@ -48,7 +48,7 @@
     {
       "id": "archive-4",
       "title": "Time After Time",
-      "cover": "images/fav/favmain.png",
+      "cover": "images/covor/aftertime.jpg",
       "duration": "5:52",
       "file": "https://s2.uupload.ir/filelink/A1dnzSQSAIRQ_0493bf05a0/hidden_-_time_after_time_inog.mp3",
       "albumId": null,
@@ -207,21 +207,6 @@
       "cover": "images/covor/Zed.jpg",
       "duration": "3:35",
       "file": "https://xx.sahand-music.ir/Archive/Z/ZedBazi/Single/Zed%20Bazi%20-%20Az%20Khazar%20Ta%20Khalije%20Fars.mp3",
-      "albumId": null,
-      "album": "تک‌آهنگ / همکاری",
-      "releaseType": "single",
-      "artists": [
-        "Mehrad Hidden"
-      ],
-      "releaseDate": null,
-      "coverNote": null
-    },
-    {
-      "id": "archive-15",
-      "title": "Tabestoon",
-      "cover": "images/fav/favmain.png",
-      "duration": "5:58",
-      "file": "https://dl.sultanmusic.ir/music/1403/4/3/Zedbazi%20-%20Tabstoon%20Kotahe.mp3",
       "albumId": null,
       "album": "تک‌آهنگ / همکاری",
       "releaseType": "single",
@@ -1215,7 +1200,7 @@
     {
       "id": "archive-be-yadet",
       "title": "Be Yadet",
-      "cover": "images/new/be-yadet.jpg",
+      "cover": "images/new/Be-Yadet.jpg",
       "duration": "4:29",
       "file": "https://dl.ir-song.com/Music/2026/11/Mehrad%20Hidden/Mehrad%20Hidden%20%E2%80%93%20Be%20Yadet.mp3",
       "albumId": null,
@@ -1234,7 +1219,7 @@
       "title": "Kheyli Vaghte",
       "cover": "images/new/kheyli-vaghte.jpg",
       "duration": "4:13",
-      "file": null,
+      "file": "https://cdn.limusic.org/Music/Archive/1405/03/05/Mehrad%20Hidden%20-%20Kheyli%20Vaghte%20(Ft%20Nava).mp3",
       "albumId": null,
       "album": "Single",
       "releaseType": "single",
@@ -1243,14 +1228,15 @@
         "NAVA"
       ],
       "releaseDate": "2026-03-20",
-      "coverNote": ""
+      "coverNote": "",
+      "sourcePage": "https://www.limusic.org/mehrad-hidden-kheyli-vaghte/"
     },
     {
       "id": "archive-fooroodgah",
       "title": "Fooroodgah (HEEN's Reinterpretation)",
-      "cover": "images/new/fooroodgah.jpg",
+      "cover": "images/new/Fooroodgah.jpg",
       "duration": "3:27",
-      "file": null,
+      "file": "https://dl.searchmusic.ir/Music/Iran/M/Mehrad%20Hidden/1405/Mehrad%20Hidden%20-%20Fooroodgah%20%28HEENs%20Reinterpretation%29.mp3",
       "albumId": null,
       "album": "Single",
       "releaseType": "single",
@@ -1259,14 +1245,15 @@
         "HEEN"
       ],
       "releaseDate": "2026-08-28",
-      "coverNote": ""
+      "coverNote": "",
+      "sourcePage": "https://searchmusic.ir/1800/"
     },
     {
       "id": "archive-old-money",
       "title": "Old Money",
       "cover": "images/new/old-money.jpg",
       "duration": "4:14",
-      "file": null,
+      "file": "https://dl.sultanmusics.com/music/1405/7/4/Zedbazi%20-%20Old%20Money.mp3",
       "albumId": null,
       "album": "Single / Z",
       "releaseType": "single",
@@ -1277,14 +1264,15 @@
         "Sohrab MJ"
       ],
       "releaseDate": "2026-10-21",
-      "coverNote": ""
+      "coverNote": "",
+      "sourcePage": "https://sultanmusics.com/%D8%A7%D9%88%D9%84%D8%AF-%D9%85%D8%A7%D9%86%DB%8C-%D8%B2%D8%AF%D8%A8%D8%A7%D8%B2%DB%8C/"
     },
     {
       "id": "archive-bara-hamishe",
       "title": "Bara Hamishe",
-      "cover": "images/new/bara-hamishe.jpg",
+      "cover": "images/new/Bara-Hamishe.jpg",
       "duration": "5:55",
-      "file": null,
+      "file": "https://dl.sultanmusics.com/music/1405/7/4/Zedbazi%20-%20Bara%20Hamishe.mp3",
       "albumId": null,
       "album": "Single / Z",
       "releaseType": "single",
@@ -1296,14 +1284,15 @@
         "Nassim"
       ],
       "releaseDate": "2026-10-21",
-      "coverNote": ""
+      "coverNote": "",
+      "sourcePage": "https://sultanmusics.com/%D8%A8%D8%B1%D8%A7-%D9%87%D9%85%DB%8C%D8%B4%D9%87-%D8%B2%D8%AF%D8%A8%D8%A7%D8%B2%DB%8C/"
     },
     {
       "id": "archive-to-hamishe-bekhand",
       "title": "To Hamishe Bekhand",
-      "cover": "images/new/to-hamishe-bekhand.jpg",
+      "cover": "images/new/To-Hamishe-Bekhand.jpg",
       "duration": "3:30",
-      "file": null,
+      "file": "https://dl.beshnomusic.com/2026/10/new/Mehrad%20Hidden%20%20Tara%20Salahi%20%20Heen%20%20-%20To%20Hamishe%20Bekhand.mp3",
       "albumId": null,
       "album": "Single",
       "releaseType": "single",
@@ -1313,14 +1302,15 @@
         "HEEN"
       ],
       "releaseDate": "2026-10-30",
-      "coverNote": ""
+      "coverNote": "",
+      "sourcePage": "https://beshnomusic.com/%D9%85%D9%87%D8%B1%D8%A7%D8%AF-%D9%87%DB%8C%D8%AF%D9%86-%D8%AA%D9%88-%D9%87%D9%85%DB%8C%D8%B4%D9%87-%D8%A8%D8%AE%D9%86%D8%AF/"
     },
     {
       "id": "archive-oof",
       "title": "Oof",
-      "cover": "images/fav/favmain.png",
+      "cover": "images/covor/oof.jpg",
       "duration": "4:02",
-      "file": null,
+      "file": "https://dl.mezrrab.com/uploads/mehradhidden/tracks/Mehrad%20Hidden%20ft%20Saman%20Wilson%20%26%20Sohrab%20MJ%20-%20Oof.mp3",
       "albumId": null,
       "album": "Single",
       "releaseType": "single",
@@ -1331,14 +1321,15 @@
         "Moody Moussavi"
       ],
       "releaseDate": "2022-09-01",
-      "coverNote": ""
+      "coverNote": "",
+      "sourcePage": "https://mezrrab.com/track/mehradhidden/oof"
     },
     {
       "id": "archive-rakab",
       "title": "Rakab",
-      "cover": "images/fav/favmain.png",
+      "cover": "images/covor/rakab.jpg",
       "duration": "4:36",
-      "file": null,
+      "file": "https://dl.mezrrab.com/uploads/mehradhidden/tracks/Mehrad%20Hidden%20-%20Rakab.mp3",
       "albumId": null,
       "album": "Single",
       "releaseType": "single",
@@ -1346,7 +1337,8 @@
         "Mehrad Hidden"
       ],
       "releaseDate": "2023-07-07",
-      "coverNote": ""
+      "coverNote": "",
+      "sourcePage": "https://mezrrab.com/track/mehradhidden/rakab"
     }
   ],
   "albums": [
@@ -2848,7 +2840,7 @@
       "Durations and direct MP3 URLs are retained only where supplied in the original project or verified metadata.",
       "Newly discovered releases without a verified direct audio URL are listed with file=null and are not falsely shown as playable.",
       "Where an official cover was not present in the source project, the artist image is used as a clearly noted fallback.",
-      "The original source contained two entries (Tabestoon / Tabstoon Kotahe) pointing to the same MP3; these were consolidated.",
+      "The incorrectly titled archive entry 'Tabestoon' was removed; it duplicated the audio URL for 'Tabstoon Kotahe' and was not a separate Mehrad Hidden release.",
       "The Toonel Vol. 2 track Tiz pointed to the exact same MP3 as Kiye in the source archive; its playback link is disabled rather than guessed.",
       "A few recent releases have metadata but no verified direct MP3 URL in the source archive; these entries remain non-playable until a legitimate listening URL is supplied.",
       "Zedbazi.com is a fan-maintained archive, not an official artist site; its track pages are used only for the displayed credits, dates, durations and artwork metadata.",
