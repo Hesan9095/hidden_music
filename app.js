@@ -113,9 +113,9 @@ $("#archiveSearch")?.addEventListener("focus",()=>{
  const list=$("#trackList");
  if(list)list.style.minHeight=`${list.getBoundingClientRect().height}px`;
 });
-$("#archiveSearch")?.addEventListener("blur",()=>{
+$("#archiveSearch")?.addEventListener("blur",e=>{
  const list=$("#trackList");
- if(list)list.style.minHeight="";
+ if(list&&!e.target.value.trim())list.style.minHeight="";
 });
 $("#archiveSearch")?.addEventListener("input",()=>{visible=12;renderArchive()});
 $("#sortSelect")?.addEventListener("change",()=>{visible=12;renderArchive()});
