@@ -1339,6 +1339,157 @@
       "releaseDate": "2023-07-07",
       "coverNote": "",
       "sourcePage": "https://mezrrab.com/track/mehradhidden/rakab"
+    },
+    {
+      "id": "requested-1",
+      "title": "درو باز کن (ورژن آکوستیک) / Daro Baz Kon (Acoustic)",
+      "cover": "images/covor/Zed.jpg",
+      "duration": null,
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Zedbazi"
+      ],
+      "releaseDate": null,
+      "coverNote": "تصویر گروه؛ کاور اختصاصی تأیید نشده است."
+    },
+    {
+      "id": "requested-2",
+      "title": "قول میدم / Ghol Midam",
+      "cover": "images/albom/Toonel-Vol-1.jpeg",
+      "duration": "5:33",
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Mehrad Hidden",
+        "Zakhmi"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "requested-3",
+      "title": "فرمون / Farmoon",
+      "cover": "images/albom/Toonel-Vol-1.jpeg",
+      "duration": "7:50",
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "requested-4",
+      "title": "مهدکودک / Mahdekoodak",
+      "cover": "images/covor/zakhar.jpg",
+      "duration": null,
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Zedbazi"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "requested-5",
+      "title": "آماده باش / Amade Bash",
+      "cover": "images/covor/Zed.jpg",
+      "duration": null,
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Zedbazi"
+      ],
+      "releaseDate": null,
+      "coverNote": "تصویر گروه؛ کاور اختصاصی تأیید نشده است."
+    },
+    {
+      "id": "requested-6",
+      "title": "عروسک / Aroosak",
+      "cover": "images/covor/Zed.jpg",
+      "duration": null,
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Zedbazi"
+      ],
+      "releaseDate": null,
+      "coverNote": "تصویر گروه؛ کاور اختصاصی تأیید نشده است."
+    },
+    {
+      "id": "requested-7",
+      "title": "دیس بک / Diss Back",
+      "cover": "images/covor/Zed.jpg",
+      "duration": null,
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Zedbazi"
+      ],
+      "releaseDate": null,
+      "coverNote": "تصویر گروه؛ کاور اختصاصی تأیید نشده است."
+    },
+    {
+      "id": "requested-8",
+      "title": "کل کل / Kal Kal",
+      "cover": "images/covor/Zed.jpg",
+      "duration": null,
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Zedbazi"
+      ],
+      "releaseDate": null,
+      "coverNote": "تصویر گروه؛ کاور اختصاصی تأیید نشده است."
+    },
+    {
+      "id": "requested-9",
+      "title": "رفتم از اینجا / Raftam",
+      "cover": "images/albom/Toonel-Vol-2.jpeg",
+      "duration": "3:36",
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Mehrad Hidden"
+      ],
+      "releaseDate": null,
+      "coverNote": null
+    },
+    {
+      "id": "requested-10",
+      "title": "شهر تاریک / Shahr Tarik",
+      "cover": "images/covor/Zed.jpg",
+      "duration": null,
+      "file": null,
+      "albumId": null,
+      "album": "آرشیو",
+      "releaseType": "archive",
+      "artists": [
+        "Zedbazi"
+      ],
+      "releaseDate": null,
+      "coverNote": "تصویر گروه؛ کاور اختصاصی تأیید نشده است."
     }
   ],
   "albums": [
