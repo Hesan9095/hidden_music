@@ -109,6 +109,14 @@ audio.addEventListener("loadedmetadata",()=>$("#duration")&&($("#duration").text
 audio.addEventListener("play",syncPlay);audio.addEventListener("pause",syncPlay);audio.addEventListener("ended",()=>{if(queue.length)playAt(current+1,queue)});
 $("#searchInput")?.addEventListener("input",renderSearch);
 $("#searchInput")?.addEventListener("keydown",e=>{if(e.key==="Enter"){const q=e.target.value.trim().toLowerCase();$("#archiveSearch").value=e.target.value;visible=12;renderArchive();$("#archive").scrollIntoView({behavior:"smooth"});$("#searchResults").style.display="none"}});
+$("#archiveSearch")?.addEventListener("focus",()=>{
+ const list=$("#trackList");
+ if(list)list.style.minHeight=`${list.getBoundingClientRect().height}px`;
+});
+$("#archiveSearch")?.addEventListener("blur",()=>{
+ const list=$("#trackList");
+ if(list)list.style.minHeight="";
+});
 $("#archiveSearch")?.addEventListener("input",()=>{visible=12;renderArchive()});
 $("#sortSelect")?.addEventListener("change",()=>{visible=12;renderArchive()});
 $("#loadMore")?.addEventListener("click",()=>{
